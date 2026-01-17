@@ -1,3 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Bevan&family=Open+Sans:wght@400;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 :root {
   font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
@@ -13,6 +19,16 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Swiper Pagination Overrides */
+.swiper-pagination-bullet {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+  opacity: 1 !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #F8E8D4 !important;
+}
+
 a {
   font-weight: 500;
   color: #646cff;
@@ -24,8 +40,6 @@ a:hover {
 
 body {
   margin: 0;
-  padding: 0;
-  display: block;
   min-width: 320px;
   min-height: 100vh;
 }
